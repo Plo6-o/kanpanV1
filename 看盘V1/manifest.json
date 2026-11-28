@@ -1,72 +1,136 @@
 {
-  "version": "20261129-0627",
-  "date": "2026-11-27",
-  "updated": "2026-11-29 06:29",
-  "note": "行情/涨停池由浏览器直连实时拉取，本 manifest 仅用于静态层版本提示",
+  "version": "20261128-2236",
+  "date": "20261127",
+  "updated": "2026-11-28 22:36",
+  "note": "行情/涨停池由浏览器直连实时拉取（东财 push2ex）；题材归因为同花顺服务端预取快照",
   "files": {
-    "index.html": {
-      "sha": "fb687e1f",
-      "bytes": 111635
-    },
     "dashboard.html": {
       "sha": "608c8eee",
       "bytes": 119550
     },
-    "board.html": {
-      "sha": "6595d32e",
-      "bytes": 39244
-    },
-    "chain.html": {
-      "sha": "3e1a055f",
-      "bytes": 31134
-    },
-    "rotate.html": {
-      "sha": "4977cabe",
-      "bytes": 40098
-    },
-    "ladder.html": {
-      "sha": "8c574684",
-      "bytes": 204460
-    },
-    "hub.html": {
-      "sha": "227b7e5b",
-      "bytes": 218730
+    "部署说明.md": {
+      "sha": "5e41e64e",
+      "bytes": 4896
     },
     "sw.js": {
       "sha": "425f8cc3",
       "bytes": 843
     },
+    "数据更新说明.md": {
+      "sha": "79eae050",
+      "bytes": 7842
+    },
     "manifest.webmanifest": {
       "sha": "e38509bd",
       "bytes": 654
     },
-    "ai_brief.json": {
-      "sha": "bfcb7a4e",
-      "bytes": 10894
+    "icon-512.png": {
+      "sha": "69ea965c",
+      "bytes": 4536
+    },
+    "chain.html": {
+      "sha": "3e1a055f",
+      "bytes": 31134
+    },
+    "index.html": {
+      "sha": "fb687e1f",
+      "bytes": 111635
+    },
+    "hub.html": {
+      "sha": "227b7e5b",
+      "bytes": 218730
     },
     "README.md": {
       "sha": "9215c913",
       "bytes": 2510
     },
-    "数据更新说明.md": {
-      "sha": "5f4462b3",
-      "bytes": 7609
+    "icon-180.png": {
+      "sha": "394dc111",
+      "bytes": 1809
+    },
+    "ai_brief.json": {
+      "sha": "bfcb7a4e",
+      "bytes": 10894
+    },
+    "board.html": {
+      "sha": "6595d32e",
+      "bytes": 39244
+    },
+    "manifest.json": {
+      "sha": "cfd44d9d",
+      "bytes": 2753
+    },
+    "icon-192.png": {
+      "sha": "6d758c4f",
+      "bytes": 1898
+    },
+    "ladder.html": {
+      "sha": "8c574684",
+      "bytes": 204460
+    },
+    "rotate.html": {
+      "sha": "4977cabe",
+      "bytes": 40098
+    },
+    "gh-pages.zip": {
+      "sha": "37d61f5f",
+      "bytes": 78592
     },
     "tools/update_daily.py": {
       "sha": "c2be5d63",
       "bytes": 7858
     },
-    "data/events.json": {
-      "sha": "26ba206f",
-      "bytes": 7665
+    "data/zt_20261118.json": {
+      "sha": "c29e3e28",
+      "bytes": 18706
+    },
+    "data/zt_20261125.json": {
+      "sha": "b9bac2a6",
+      "bytes": 21362
+    },
+    "data/zt_20261123.json": {
+      "sha": "d8bface2",
+      "bytes": 47930
+    },
+    "data/zt_20261119.json": {
+      "sha": "80610da1",
+      "bytes": 14269
+    },
+    "data/zt_20261124.json": {
+      "sha": "52811f4e",
+      "bytes": 23214
+    },
+    "data/zt_20261112.json": {
+      "sha": "389c9037",
+      "bytes": 18225
+    },
+    "data/zt_20261120.json": {
+      "sha": "70aba52d",
+      "bytes": 15522
+    },
+    "data/zt_latest.json": {
+      "sha": "9c236734",
+      "bytes": 119579
     },
     "data/policy.json": {
       "sha": "b3ab931c",
       "bytes": 7299
     },
-    "data/zt_20261112.json": {
-      "sha": "389c9037",
-      "bytes": 18225
+    "data/zt_20261127.json": {
+      "sha": "9c236734",
+      "bytes": 119579
+    },
+    "data/events.json": {
+      "sha": "26ba206f",
+      "bytes": 7665
+    },
+    "data/zt_20261117.json": {
+      "sha": "0e761c48",
+      "bytes": 17701
+    },
+    "data/zt_20261126.json": {
+      "sha": "ac26de5f",
+      "bytes": 25574
     },
     "data/zt_20261113.json": {
       "sha": "1fad0976",
@@ -75,51 +139,12 @@
     "data/zt_20261116.json": {
       "sha": "24ae97fa",
       "bytes": 16521
-    },
-    "data/zt_20261117.json": {
-      "sha": "0e761c48",
-      "bytes": 17701
-    },
-    "data/zt_20261118.json": {
-      "sha": "c29e3e28",
-      "bytes": 18706
-    },
-    "data/zt_20261119.json": {
-      "sha": "80610da1",
-      "bytes": 14269
-    },
-    "data/zt_20261120.json": {
-      "sha": "70aba52d",
-      "bytes": 15522
-    },
-    "data/zt_20261123.json": {
-      "sha": "d8bface2",
-      "bytes": 47930
-    },
-    "data/zt_20261124.json": {
-      "sha": "52811f4e",
-      "bytes": 23214
-    },
-    "data/zt_20261125.json": {
-      "sha": "b9bac2a6",
-      "bytes": 21362
-    },
-    "data/zt_20261126.json": {
-      "sha": "ac26de5f",
-      "bytes": 25574
-    },
-    "data/zt_20261127.json": {
-      "sha": "8a28ea23",
-      "bytes": 119502
-    },
-    "data/zt_latest.json": {
-      "sha": "8a28ea23",
-      "bytes": 119502
     }
   },
   "live": {
-    "quote": "https://qt.gtimg.cn (浏览器直连, ACAO:*)",
-    "ztpool": "https://data.10jqka.com.cn/dataapi/limit_up/limit_up_pool (浏览器直连, ACAO 反射 Origin)",
-    "note": "涨停池支持任意历史交易日 + 翻页取全量 → 页面可自选日期，无需覆盖静态文件"
+    "quote": "https://qt.gtimg.cn (浏览器直连)",
+    "ztpool_browser": "https://push2ex.eastmoney.com/getTopicZTPool (浏览器直连)",
+    "ztpool_server": "https://data.10jqka.com.cn/dataapi/limit_up/limit_up_pool (服务端, 含题材归因)",
+    "note": "涨停池支持任意历史交易日 + 翻页取全量"
   }
 }
