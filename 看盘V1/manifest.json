@@ -1,7 +1,7 @@
 {
-  "version": "20261202-0456",
-  "date": "20261202",
-  "updated": "2026-12-02 04:56",
+  "version": "20261203-0924",
+  "date": "20261203",
+  "updated": "2026-12-03 09:24",
   "note": "行情/涨停池由浏览器直连实时拉取（东财 push2ex）；题材归因为同花顺服务端预取快照",
   "files": {
     "dashboard.html": {
@@ -57,8 +57,8 @@
       "bytes": 39244
     },
     "manifest.json": {
-      "sha": "3a1c6d20",
-      "bytes": 3330
+      "sha": "21003bbb",
+      "bytes": 3414
     },
     "icon-192.png": {
       "sha": "6d758c4f",
@@ -113,8 +113,8 @@
       "bytes": 15522
     },
     "data/zt_latest.json": {
-      "sha": "59f3b593",
-      "bytes": 21763
+      "sha": "67a50c17",
+      "bytes": 31602
     },
     "data/policy.json": {
       "sha": "b3ab931c",
@@ -139,6 +139,10 @@
     "data/zt_20261130.json": {
       "sha": "2f56cc7d",
       "bytes": 68281
+    },
+    "data/zt_20261203.json": {
+      "sha": "67a50c17",
+      "bytes": 31602
     },
     "data/zt_20261113.json": {
       "sha": "1fad0976",
